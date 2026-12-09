@@ -18,6 +18,8 @@ Social media traffic is the most accessible path for using AI in side hustles to
 2. [Chapter 444: Earning Service Fees by Installing OpenClaw and Claude Code for Clients](程序员的副业赚钱宝典/ch0444.md)
 3. [Chapter 445: Earning Commissions by Building Overseas Freight Forwarding Websites](程序员的副业赚钱宝典/ch0445.md)
 4. [Chapter 446: Earning High Commissions by Integrating Overseas Ad APIs via Agents](程序员的副业赚钱宝典/ch0446.md)
+5. [Chapter 447: Earning Margins by Building an AI API Aggregation and Distribution Platform](程序员的副业赚钱宝典/ch0447.md)
+6. [Chapter 448: Earning Subscription and Traffic Fees by Building a Local AI Coding CLI](程序员的副业赚钱宝典/ch0448.md)
 ## AI Technology-Based Money-Making Ideas
 ### Insights on Making Money with Technology
 - **Focus on Niches, Not Platforms**: Focusing on a specific niche is easier than creating a general-purpose platform.
