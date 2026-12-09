@@ -11,18 +11,20 @@ This is **AI Money Maker Handbook (兼职赚钱方案博物馆)** - a Chinese-la
 The repository contains two main content directories:
 
 1. **程序员的副业赚钱宝典** (Programmer's Side Hustle Handbook)
-   - 425 chapters (ch0001.md - ch0425.md)
+   - 442 chapters (ch0001.md - ch0448.md; ch0012, ch0013, ch0044, ch0135 do not exist; ch0062 and ch0140 exist only as ch0062-f.md and ch0140-f.md)
    - Practical guides for programmers to monetize their technical skills
    - Focus on actionable business strategies, financial calculations, and Chinese market specifics
 
 2. **创业者早期的烦恼树洞** (Early-Stage Founder's Q&A)
-   - 39 chapters covering startup fundamentals
+   - 70 chapters covering startup fundamentals (ch0039 onwards are shorter Q&A entries)
    - Topics include: PMF, funding rounds, equity, compliance, metrics (MAU, ARR, LTV/CAC)
    - Q&A format with user questions and detailed responses
 
 ## Content Writing Philosophy
 
 ### Agent Configuration (.prompt/ directory)
+
+> Note: `.prompt/`, `agent.md`, `skill.md` and `mm-README.md` are listed in `.gitignore` and are **not in the repository**. They exist only on the original author's machine. The summary below is the reference to follow when they are absent.
 
 The repository uses a specialized content generation framework defined in:
 
@@ -79,20 +81,19 @@ When creating or updating chapters in 程序员的副业赚钱宝典:
 ## Git Workflow
 
 - **Main branch**: `main`
-- **Current status**: Modified `.gitignore`
 - **Commit style**: Descriptive messages in Chinese or English
 
 ## File Naming Conventions
 
 - Chapter files: `ch####.md` (zero-padded 4 digits)
-- Range: ch0001.md to ch0425.md (程序员的副业赚钱宝典)
-- Range: ch0001.md to ch0039.md (创业者早期的烦恼树洞)
+- Range: ch0001.md to ch0448.md (程序员的副业赚钱宝典); new chapters continue from ch0449.md
+- Range: ch0001.md to ch0070.md (创业者早期的烦恼树洞)
 
 ## Content Update Workflow
 
-When updating chapters (as mentioned in mm-README.md):
+When updating chapters (as described in the gitignored mm-README.md):
 
-1. Read `.prompt/agent.md` and `.prompt/skill.md` for persona and skills
+1. Read `.prompt/agent.md` and `.prompt/skill.md` for persona and skills if present; otherwise use the summary under "Agent Configuration" above
 2. Target chapters: ch0374.md onwards
 3. Enhance with:
    - More operational details
